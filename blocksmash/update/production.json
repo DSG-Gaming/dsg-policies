@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "androidMinVersion": "1.0.2",
+  "androidMinVersion": "1.0.3",
   "androidMinVersionCode": 0,
   "iosMinVersion": "1.0.1"
 }
